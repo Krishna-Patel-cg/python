@@ -140,10 +140,11 @@
 # for i in range(2,num):
 #     if num%i ==0:
 #         count += 1
+#         print(num)
 # if count == 0:
-#     print("its a prime number")
+#     print("prime number")
 # else:
-#     print("its not a prime number")
+#     print("not a prime number")
 
 # num = int(input("Enter a number: "))
 # if num > 1:
@@ -156,8 +157,83 @@
 # else:
 #     print("is not a prime number")
 
-list1 = [1,2,4]
-list2 = [1,3,4]
-for i in list2:
-    list.extend(list2[i])
-print(list1)
+
+
+
+# def is_prime_recursive(n, divisor=2):
+#     if n <= 1:
+#         return False
+#     if divisor * divisor > n:
+#         return True
+#     if n % divisor == 0:
+#         return False
+#     return is_prime_recursive(n, divisor + 1)
+# is_prime_recursive(19,2)
+
+                                               
+# num = 29
+# if is_prime_recursive(num):
+#     print("ek Prime number hai.")
+# else:
+#     print("ek Prime number nahi hai.")
+
+
+
+# list1 = [1,2,4]
+# list2 = [1,3,4]
+# for i in list2:
+#     list.extend(list2[i])
+# print(list1)
+
+
+# for num in range(2,21):
+#     for i in range(2,num):
+#         if num%i==0: 
+#             break
+#     else:
+#         print(num,end=" ")
+
+
+# n=5
+# sum=1
+# for i in range(n+1):
+#     if i==0 or i==1:
+#         print("1")
+#     else:
+#         sum*=i
+# print(sum)
+# number=145
+
+
+# def factorial(d):
+#     if d == 0 or d == 1:
+#         return 1
+#     return d * factorial(d - 1)
+# def strong(num):
+#     if num < 0:
+#         return False
+#     total = 0
+#     temp = num
+#     while temp > 0:
+#         digit = temp % 10
+#         total += factorial(digit)
+#         temp = temp//10
+#     return total == num
+
+
+# print(strong(145)) 
+# print(strong(6)) 
+
+def facc(last):
+    if last==0 or last==1:
+      return 1
+    return facc(last)+facc(last-1)
+def fac(n):
+    total=0
+    while n==0:
+       last=n%10
+       total+=fac(last)
+       n=n//10
+    return total==n
+print(fac(145))      
+
