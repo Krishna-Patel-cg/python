@@ -1,0 +1,2 @@
+nums=(5, 2, 5, 7, 5, 9)
+print(nums.count(5))
